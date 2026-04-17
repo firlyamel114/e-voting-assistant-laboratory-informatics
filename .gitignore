@@ -1,0 +1,65 @@
+# ================================
+# LARAVEL
+# ================================
+/vendor/
+/node_modules/
+
+# Environment - JANGAN PERNAH DIUPLOAD
+.env
+.env.backup
+.env.production
+.env.staging
+
+# Laravel cache & storage
+/bootstrap/cache/
+/storage/*.key
+/storage/app/
+/storage/logs/
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/testing/
+/storage/framework/views/
+
+# Laravel compiled
+public/hot
+public/storage
+public/mix-manifest.json
+public/build/
+
+# ================================
+# DOCKER
+# ================================
+# Docker volumes & data
+docker/data/
+docker/volumes/
+docker/mysql/
+docker/postgres/
+docker/redis/
+
+# Docker override (konfigurasi lokal)
+docker-compose.override.yml
+
+# ================================
+# DEPENDENCY & BUILD
+# ================================
+package-lock.json
+yarn.lock
+npm-debug.log
+yarn-error.log
+
+# ================================
+# OS & EDITOR
+# ================================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ================================
+# LOG & TEMP
+# ================================
+*.log
+*.cache
+.phpunit.result.cache
